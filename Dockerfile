@@ -1,4 +1,4 @@
-FROM docker.io/nodered/node-red:5.0.11
+FROM docker.io/nodered/node-red:5.0.12
 
 RUN npm install --unsafe-perm --no-update-notifier --no-fund --omit=dev \
     node-red-contrib-actionflows \
